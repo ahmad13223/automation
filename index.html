@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. Rebaz Dental Clinic - Professional Dental Care</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/@n8n/chat/dist/style.css" rel="stylesheet" />
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="nav-brand">
+                <h1 class="logo">Dr. Rebaz</h1>
+                <span class="tagline">Dental Clinic</span>
+            </div>
+            <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle menu">
+                <i class="fas fa-bars"></i>
+            </button>
+            <nav class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link">Home</a>
+         
+                <a href="#about" class="nav-link">About</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="hero-pattern"></div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    
+                    <h1 class="hero-main-title">Transform Your<br><span class="highlight">Smile</span> Today</h1>
+                    <p class="hero-subtitle-text">Experience world-class dental care with Dr. Rebaz.<br>Your journey to a perfect smile starts with a simple conversation.</p>
+                    <button class="hero-cta-btn" id="openChatBtn">
+                        <i class="fas fa-comments"></i>
+                        Chat with Dr. Rebaz Now!
+                    </button>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="doctor-container">
+                    <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Dr. Rebaz - Professional Dentist" class="doctor-photo">
+                    <div class="doctor-info">
+                        <h3 class="doctor-name">Dr. Rebaz</h3>
+                        <p class="doctor-title">Oral Surgeon</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section id="booking" class="booking-section-main">
+        <div class="container">
+            <div class="booking-header">
+                <h3 class="booking-title">Ready to Schedule Your Visit?</h3>
+                <p class="booking-subtitle">Choose your preferred booking method</p>
+            </div>
+            <div class="booking-methods">
+                <div class="booking-method">
+                    <div class="method-content">
+                        <i class="fas fa-comments method-icon"></i>
+                        <h4>Chat with Us</h4>
+                        <p>Get instant assistance</p>
+                        <button id="openChatFromBookingBtn" class="chat-register-btn">
+                            <i class="fas fa-comments"></i>
+                            Click to Chat with Dr. Rebaz Now!
+                        </button>
+                    </div>
+                </div>
+                <div class="booking-divider">
+                    <span>OR</span>
+                </div>
+                <div class="booking-method">
+                    <div class="method-content">
+                        <i class="fas fa-calendar-plus method-icon"></i>
+                        <h4>Book Online</h4>
+                        <p>Schedule appointment</p>
+                        <a href="booking.html" class="booking-btn">
+                            Book Now
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number">500+</span>
+                    <span class="stat-label">Happy Patients</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">5+</span>
+                    <span class="stat-label">Years Experience</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">100%</span>
+                    <span class="stat-label">Satisfaction</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Dr. Rebaz</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Dr. Rebaz is a highly qualified dental professional committed to providing exceptional oral healthcare services. With years of experience and a passion for dental excellence, our clinic offers comprehensive dental solutions in a comfortable and modern environment.</p>
+                    <div class="credentials">
+                        <div class="credential-item">
+                            <i class="fas fa-graduation-cap"></i>
+                            <span>Advanced Dental Education</span>
+                        </div>
+                        <div class="credential-item">
+                            <i class="fas fa-university"></i>
+                            <span>Master Degree</span>
+                        </div>
+                        <div class="credential-item">
+                            <i class="fas fa-medal"></i>
+                            <span>Doctorate Degree</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">Our Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <i class="fas fa-star service-icon"></i>
+                    <h3>Hollywood Smile</h3>
+                    <p>Transform your smile with our premium Hollywood Smile makeover using porcelain veneers, teeth whitening, and cosmetic contouring for a celebrity-worthy smile.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-tooth service-icon"></i>
+                    <h3>Dental Implants</h3>
+                    <p>Permanent tooth replacement solution using titanium implants that look and feel like natural teeth. Restore your smile and chewing function.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-smile service-icon"></i>
+                    <h3>Teeth Whitening</h3>
+                    <p>Professional in-office and take-home whitening treatments to brighten your smile by several shades safely and effectively.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-gem service-icon"></i>
+                    <h3>Porcelain Veneers</h3>
+                    <p>Custom-made thin shells bonded to the front of teeth to correct discoloration, chips, gaps, and misalignment for a perfect smile.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-user-md service-icon"></i>
+                    <h3>Root Canal Treatment</h3>
+                    <p>Save infected or damaged teeth with advanced root canal therapy. Pain-free procedure to preserve your natural teeth.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-teeth service-icon"></i>
+                    <h3>Orthodontics & Braces</h3>
+                    <p>Straighten teeth and correct bite issues with traditional braces, clear aligners, and modern orthodontic solutions for all ages.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-shield-alt service-icon"></i>
+                    <h3>Gum Treatment</h3>
+                    <p>Comprehensive periodontal care including deep cleaning, scaling, root planing, and gum disease treatment to maintain healthy gums.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-crown service-icon"></i>
+                    <h3>Dental Crowns & Bridges</h3>
+                    <p>Restore damaged or missing teeth with high-quality crowns and bridges that match your natural teeth perfectly.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Contact Us</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Location</h4>
+                            <p>Professional Medical Center<br>City Center, Kurdistan Region</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+964 7721557666</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@drrebaz.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Hours</h4>
+                            <p>Mon-Fri: 9:00 AM - 6:00 PM<br>Sat: 9:00 AM - 2:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>Dr. Rebaz Dental Clinic</h3>
+                    <p>Professional dental care you can trust</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#home">Home</a>
+                    <a href="booking.html">Book Appointment</a>
+                    <a href="#about">About</a>
+                    <a href="#contact">Contact</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Dr. Rebaz Dental Clinic. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Chat Modal -->
+    <div id="chatModal" class="chat-modal">
+        <div class="chat-modal-overlay"></div>
+        <div class="chat-modal-container">
+            <div class="chat-modal-header">
+                <h3 class="chat-modal-title">Dr. Rebaz Clinic - Chat & Records</h3>
+                <button class="chat-modal-close" id="closeChatModal">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="chat-modal-body">
+                <div class="chat-modal-left">
+                    <div id="chatModalContainer" class="chat-modal-content">
+                        <!-- N8N chat will be initialized here -->
+                    </div>
+                </div>
+                <div class="chat-modal-right">
+                    <div class="sheets-container">
+                        <div class="sheets-header">
+                            <h4>Patient Records</h4>
+                            <a href="https://docs.google.com/spreadsheets/d/1q0vFqvYfn_z7Hq8goDVlGBgxVyfcXXcVGH7GtsUDweI/edit?usp=sharing" target="_blank" class="sheets-link">
+                                <i class="fas fa-external-link-alt"></i> Open in Google Sheets
+                            </a>
+                        </div>
+                        <div class="sheets-iframe-wrapper">
+                            <iframe 
+                                src="https://docs.google.com/spreadsheets/d/1q0vFqvYfn_z7Hq8goDVlGBgxVyfcXXcVGH7GtsUDweI/preview?rm=minimal" 
+                                class="sheets-iframe"
+                                frameborder="0"
+                                allowfullscreen>
+                            </iframe>
+                            <div class="sheets-note">
+                                <p><i class="fas fa-info-circle"></i> If the sheet doesn't load, please <a href="https://docs.google.com/spreadsheets/d/1q0vFqvYfn_z7Hq8goDVlGBgxVyfcXXcVGH7GtsUDweI/edit?usp=sharing" target="_blank">publish it to the web</a> first (File → Share → Publish to web)</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
